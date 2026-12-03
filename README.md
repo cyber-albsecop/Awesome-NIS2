@@ -15,9 +15,14 @@ Official documents, guidelines, and resources related to the NIS2 Directive
 - [SANS InfoSec Policy Templates](https://www.sans.org/information-security-policy/)
 - [NIS2 to ISO27001](https://www.huntandhackett.com/blog/iso-mapping-tool)
 - [NIS2 vs ISO27001 vs CIS8](https://www.compliancehub.wiki/content/files/2025/02/NIS2-versus-ISO27001_2022-versus-CIS-v8.pdf)
+- [NIS2 penetration testing and vulnerability assessment requirements](https://zerohunt.ai/learn/nis2-penetration-testing-vulnerability-assessment-requirements/) - Whether NIS2 requires penetration testing, what Implementing Regulation (EU) 2024/2690 adds, and the evidence auditors ask for
 
 ### Germany
 - [#nis2know info packs](https://www.bsi.bund.de/dok/nis-2-infopakete)
+
+### Italy
+- [ACN - NIS portal](https://www.acn.gov.it/portale/nis) - National competent authority: registration, determinations and guidance
+- [Legislative Decree 138/2024 guide (Italian)](https://zerohunt.ai/it/learn/decreto-138-2024-nis2-italia/) - Italian transposition of NIS2: scope, management liability, incident notification deadlines, ACN inspections
 
 ## Tools
 Tools and scripts to help implement NIS2 requirements
